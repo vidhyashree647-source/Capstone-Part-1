@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/Capstone-Part-1/static/css/main.715cea2c.css",
-    "main.js": "/Capstone-Part-1/static/js/main.860f2260.js",
+    "main.js": "/Capstone-Part-1/static/js/main.e8e8255a.js",
     "index.html": "/Capstone-Part-1/index.html",
     "main.715cea2c.css.map": "/Capstone-Part-1/static/css/main.715cea2c.css.map",
-    "main.860f2260.js.map": "/Capstone-Part-1/static/js/main.860f2260.js.map"
+    "main.e8e8255a.js.map": "/Capstone-Part-1/static/js/main.e8e8255a.js.map"
   },
   "entrypoints": [
     "static/css/main.715cea2c.css",
-    "static/js/main.860f2260.js"
+    "static/js/main.e8e8255a.js"
   ]
 }
